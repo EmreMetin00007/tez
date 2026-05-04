@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+lightgbm
+catboost
+geopandas
+shapely
+pyproj
+statsmodels
+tensorflow

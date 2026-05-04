@@ -1,0 +1,21 @@
+{
+  "final_best_model": {
+    "model": "Fault/segment panel LightGBM",
+    "target": "Normal dönem M>=1.5 aylık deprem sayısı",
+    "wMAPE_%": 11.899,
+    "MAE": 20.31,
+    "RMSE": 25.243,
+    "R2": 0.845
+  },
+  "previous_main_model": {
+    "model": "Top-3 Ensemble",
+    "target": "Normal dönem M>=1.5 aylık deprem sayısı",
+    "wMAPE_%": 16.124,
+    "R2": 0.447
+  },
+  "quantile_model": {
+    "model": "Quantile Gradient Boosting",
+    "wMAPE_%": 14.194,
+    "coverage_%": 93.75
+  }
+}
