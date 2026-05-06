@@ -55,7 +55,7 @@ def save_segment_prediction_chart():
 
 def save_model_comparison_chart():
     rows = []
-    # Bilinen özet değerleri kullan; istenirse CSV'den okuyarak güncellenebilir.
+    
     rows.append({"Yaklaşım": "Top-3 Ensemble", "wMAPE": 16.124})
     rows.append({"Yaklaşım": "Quantile GB", "wMAPE": 14.194})
     rows.append({"Yaklaşım": "Grid uzay-zaman", "wMAPE": 27.249})
